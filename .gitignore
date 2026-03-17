@@ -1,0 +1,25 @@
+node_modules/
+dist/
+.DS_Store
+Thumbs.db
+[Bb]in/
+[Oo]bj/
+TestResults/
+.vs/
+.idea/
+
+# Local runtime data
+**/App_Data/
+**/DataProtection-Keys/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.mdf
+*.ldf
+
+# Local .NET user settings
+*.user
+*.rsuser
+*.suo
